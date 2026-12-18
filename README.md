@@ -1,14 +1,15 @@
-## Quality ANC using BDHS data
+# Quality ANC using BDHS Data
 Levels and Determinants of Quality Antenatal Care in Bangladesh
 
-# Overview
+## Overview
+This repository provides Stata code for examining the levels and determinants of quality antenatal care in Bangladesh using nationally representative Bangladesh Demographic and Health Survey (BDHS) data.
 
-This repository contains statistical analysis code associated with the peer-reviewed research article, Levels and determinants of quality antenatal care in Bangladesh: Evidence from the Bangladesh Demographic and Health Survey, published in PLOS ONE in 2023.
+The analytical code was developed to assess factors associated with quality antenatal care utilization and support evidence-based maternal and child health research.
 
-The research examines the levels and determinants of quality antenatal care in Bangladesh using nationally representative survey data. This repository aims to promote research transparency, computational reproducibility, and the reuse of statistical methods in maternal and child health research.
+This repository aims to promote scientific transparency, computational reproducibility, knowledge sharing, and the reuse of statistical methods in public health research.
 
-# Lead Author
-
+## Lead Author
 Ema Akter
 
+## Related Research
 https://doi.org/10.1371/journal.pone.0269767
